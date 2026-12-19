@@ -7,7 +7,7 @@ body {
   font-optical-sizing: auto;
   font-style: normal;
   font-variation-settings: "GRAD" 0;
-  min-height: 1clear00vh;
+  min-height: 100vh;
   margin: 0;
   background-color: white;
   display: flex;
