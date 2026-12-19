@@ -5,14 +5,6 @@ const email = document.getElementById("email");
 const delay = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 const staticCheckbox = document.getElementById("static-checkbox");
 
-openBtn.addEventListener("click", () => {
-  dialog.showModal();
-});
-
-closeBtn.addEventListener("click", () => {
-  dialog.close();
-});
-
 function copyToClipboard(text) {
   navigator.clipboard.writeText(text);
 }
